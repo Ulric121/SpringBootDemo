@@ -12,3 +12,7 @@
 ### 11.design pattern: factory pattern
 ### 12.Lambda
 ### 13.reflection
+
+## 版本说明
+
+该版本是 0.3.0
